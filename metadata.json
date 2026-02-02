@@ -1,0 +1,7 @@
+{
+  "name": "NextHire Labs",
+  "description": "A modern skill-verification and hiring platform where students prove talent through challenges and companies hire based on verified proof.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

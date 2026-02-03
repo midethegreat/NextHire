@@ -22,12 +22,3 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
-
-# Django
-*.sqlite3
-__pycache__/
-*.py[cod]
-venv/
-env/
-backend/venv/
-backend/env/
